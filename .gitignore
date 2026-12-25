@@ -1,0 +1,57 @@
+# ---- Runtime data: SQLite DB, WAL/SHM files, uploaded media (never commit) ----
+data/
+**/data/
+*.db
+*.db-*
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# ---- Local backups ----
+backup_before_*/
+backup_*/
+*.bak
+*.bak_*
+
+# ---- Secrets / local env ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+deepseek.txt
+adva.txt
+vercel.txt
+
+# ---- Dependencies and build output ----
+node_modules/
+**/node_modules/
+source/frontend/dist/
+dist/
+
+# ---- Python caches / virtualenvs ----
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# ---- Local build-loop logs and agent output ----
+output/
+agents-output/
+*.log
+
+# ---- Machine-specific Windows launchers (contain a personal tailnet hostname) ----
+start_prompts_repo.bat
+start_prompts_repo.ps1
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/

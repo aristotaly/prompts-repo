@@ -1,0 +1,24 @@
+# Copy to the target repo root as `.repo-index.toml` and adjust.
+# Consumed by generate_index.py (repo-index-factory skill).
+
+[index]
+out_dir = "agents-output/repository-index"
+
+# Directories/prefixes to never index (data, builds, caches, deps, generated).
+skip_prefixes = [
+  ".git/", ".venv/", "venv/", "node_modules/", "dist/", "build/",
+  "__pycache__/", ".mypy_cache/", ".pytest_cache/", "coverage/",
+  "data/",
+]
+
+# Extra text suffixes beyond the built-in defaults (rarely needed).
+extra_text_suffixes = []
+
+# Map a top-level path prefix -> human "layer" label used in the inventory.
+# Longest-prefix wins. Anything unmatched falls back to its top-level dir.
+[index.layers]
+"src/api" = "http-api"
+"src/core" = "domain"
+"web/src" = "web-app"
+"scripts" = "tooling"
+"tests" = "tests"

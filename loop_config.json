@@ -1,0 +1,32 @@
+{
+  "free_128b": {
+    "base_url": "http://127.0.0.1:8082",
+    "model": "claude-sonnet-4-20250514",
+    "_comment_model": "Claude alias routed by local FCC (127.0.0.1:8082) to the configured free model"
+  },
+  "deepseek": {
+    "base_url": "https://api.deepseek.com",
+    "model": "deepseek-v4-pro"
+  },
+  "deepseek_pricing_usd_per_million": {
+    "input_cache_miss": 1,
+    "input_cache_hit": 0.1,
+    "output": 4,
+    "_comment": "Conservative placeholder rates. Set to your model's current DeepSeek prices."
+  },
+  "max_deepseek_usd": 2,
+  "max_output_tokens": {
+    "slice": 3000,
+    "build": 12000,
+    "verify": 300,
+    "fix": 8000
+  },
+  "input_token_caps": {
+    "slice": 2500,
+    "build": 6000,
+    "verify": 1500,
+    "fix": 3500
+  },
+  "command_timeout_sec": 900,
+  "model_timeout_sec": 600
+}
